@@ -57,16 +57,13 @@ const RE_STRING_CONTENT = /^[^"\\]+/
 const RE_STRING_ESCAPE = /^\\(?:u\{[\da-fA-F]*\}|.)/
 const RE_BACKSLASH = /^\\/
 const RE_LANGUAGE_CONSTANT = /^(?:False|Nil|True)\b/
-const RE_KEYWORD =
-  /^(?:as|assert|auto|case|const|delegate|derive|echo|else|fn|if|implement|import|let|macro|opaque|panic|pub|test|todo|type|use)\b/
+const RE_KEYWORD = /^(?:as|assert|auto|case|const|delegate|derive|echo|else|fn|if|implement|import|let|macro|opaque|panic|pub|test|todo|type|use)\b/
 const RE_ATTRIBUTE = /^@[a-z][a-z\d_]*/
-const RE_NUMBER =
-  /^(?:0[xX][\da-fA-F](?:_?[\da-fA-F])*|0[oO][0-7](?:_?[0-7])*|0[bB][01](?:_?[01])*|\d(?:_?\d)*(?:\.\d(?:_?\d)*)?(?:e-?\d(?:_?\d)*)?)/
+const RE_NUMBER = /^(?:0[xX][\da-fA-F](?:_?[\da-fA-F])*|0[oO][0-7](?:_?[0-7])*|0[bB][01](?:_?[01])*|\d(?:_?\d)*(?:\.\d(?:_?\d)*)?(?:e-?\d(?:_?\d)*)?)/
 const RE_FUNCTION_NAME = /^[a-z_][a-z\d_]*(?=\s*\()/
 const RE_TYPE_NAME = /^[A-Z][a-zA-Z\d_]*/
 const RE_VARIABLE_NAME = /^[a-z_][a-z\d_]*/
-const RE_PUNCTUATION =
-  /^(?:<=\.|>=\.|<\.|>\.|\+\.|-\.|\/\.|\*\.|<-|->|\|>|\.\.|==|!=|<=|>=|&&|\|\||<>|<<|>>|[()[\]{},:#!@.;?~%^&*+\-=|<>\/])/
+const RE_PUNCTUATION = /^(?:<=\.|>=\.|<\.|>\.|\+\.|-\.|\/\.|\*\.|<-|->|\|>|\.\.|==|!=|<=|>=|&&|\|\||<>|<<|>>|[()[\]{},:#!@.;?~%^&*+\-=|<>\/])/
 const RE_ANY_CHARACTER = /^./u
 
 export const initialLineState = {
